@@ -1,0 +1,13 @@
+@'
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+bin/
+.vscode/
+*.class
+*.log
+hs_err_pid*
+'@ | Out-File -Encoding utf8 .gitignore
